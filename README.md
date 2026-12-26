@@ -114,3 +114,61 @@ Tape for lint, mild soap and cool water only if needed, never soak, cornstarch l
 Indoors, visible, and out of hot cars. More care notes live at https://needohfuzzball.net/ too.
 
 This is an independent guide, not affiliated with Schylling. Confirm size, pack count, style, and price on the listing you buy from, because retailers change all four.
+
+
+## How do you choose by where it will live?
+
+Start with the place, not the color. A ball that lives in a pencil case needs a different footprint from one that sits beside a sofa, and a ball shared by siblings needs a different plan from a ball kept for one desk.
+
+The Teenie 1.5 inch balls come as a 3-pack for $5.99, so they suit small bags, party favors, classroom rewards, and spare copies. The Regular 2.5 inch ball at $4.99 is the everyday middle ground for most hands. The Super 4.5 inch ball at $12.99 is a two-handed, stay-at-home option.
+
+| Place | Better fit |
+| --- | --- |
+| Pencil case or small pouch | Teenie 1.5 inch |
+| School bag or work desk | Regular 2.5 inch |
+| Sofa, reading chair, family room | Super 4.5 inch |
+| Shared by two or three children | Teenie 3-pack |
+| Gift for someone new to the range | Regular 2.5 inch |
+
+That simple place-first check prevents the two most common disappointments: buying the Super for a pocket, or buying one small ball when three people expected to share it. If you are still torn between two sizes, the size notes at https://needohfuzzball.net/ walk through the same choice with pictures.
+
+## Which style should you pick?
+
+Style is mostly about look and feel in the hand, so let the person who will squeeze it decide when you can. The named styles to look for are Wonder Waves, Flower Power, Wild Cats, and the Classic Velvet Squeeze at $5.99.
+
+- Wonder Waves suits anyone who likes a swirled, watery look.
+- Flower Power is the cheerful, floral option for gift bags.
+- Wild Cats is the playful animal-print choice for younger fans.
+- Classic Velvet Squeeze is the plain, soft-looking option for a desk.
+
+Check the style name on the listing or packaging before you pay. Similar-looking squeeze balls are easy to confuse in a thumbnail, and the style name is a quicker check than the photo alone.
+
+## What mistakes shorten its life?
+
+Most damage comes from treating a squeeze ball like a stretch toy. Squeeze it, press it, and roll it between your palms. Do not stretch, pull, or bite it, and keep sharp objects, pens, and keys away from the surface in a crowded bag.
+
+Heat is the other quiet problem. Keep the ball out of hot cars and away from sunny windowsills for long stretches. A cool indoor spot protects both the surface and the feel.
+
+Cleaning mistakes matter too. Lint comes off with sticky tape and light pressure. Real grime needs only mild soap and cool water, and you should never soak the ball. If it feels tacky after cleaning and drying, a light dusting of cornstarch, with the excess shaken off, is the gentle fix.
+
+## How should you give it as a gift?
+
+For a first gift, the Regular is the safest single choice: big enough to feel substantial, small enough for a bag, and priced at $4.99. For a group, the Teenie 3-pack at $5.99 avoids arguments because there is one each. For a family room or a keen squeezer at home, the Super at $12.99 makes the statement.
+
+Add a short note with the care basics: squeeze, do not pull; tape for lint; mild soap and cool water if needed; keep it out of hot cars. That one card saves the recipient from guessing, and it keeps a small gift feeling thoughtful rather than throwaway. More gift ideas are collected at https://needohfuzzball.net/ for anyone building a small bundle.
+
+### Is one ball enough for siblings?
+
+Usually not. One Regular invites turn-taking arguments, while the Teenie 3-pack gives each child a ball of their own for $5.99.
+
+### Can it go in a school bag?
+
+Yes, the Teenie and Regular sizes travel well. Keep it in a pouch away from sharp items, and do not leave the bag in a hot car.
+
+### What if it feels sticky?
+
+Clean it gently first with mild soap and cool water, let it dry fully, then dust lightly with cornstarch and shake off the excess.
+
+### Does the 4.5 out of 5 rating guarantee I will like it?
+
+No. The 4.5 out of 5 from 2,400 Amazon ratings is a popularity signal, not a promise. Size fit and gentle handling matter more day to day.
